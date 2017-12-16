@@ -1,3 +1,5 @@
+Contributions are very welcome. Please see the below steps on how to contribute for the different components.
+
 # Build Tools
 
 ## Steps
